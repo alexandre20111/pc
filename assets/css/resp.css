@@ -1,0 +1,116 @@
+
+/* Nav bar */
+@media (max-width: 600px){
+    nav{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    /* .burger{
+        display: flex;
+    } */
+
+    /* .visible{
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        transition: 0.5s;
+    } */
+
+
+}
+
+/* About Responsive */
+@media (max-width: 768px) {
+  #about {
+    padding: 30px 20px;
+    margin: 40px 20px;
+  }
+
+  #about h2 {
+    font-size: 1.8rem;
+  }
+
+  #about p, #about li {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #about {
+    padding: 25px 15px;
+  }
+
+  #about h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Responsive Home */
+@media (max-width: 768px) {
+  
+
+  .home-content {
+    padding: 40px 20px;
+  }
+
+  .home-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .home-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .home-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .home-content button {
+    width: 80%;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .home-content h2 {
+    font-size: 1.1rem;
+  }
+
+  .home-content h3 {
+    font-size: 1rem;
+  }
+
+  .home-content button {
+    width: 100%;
+  }
+}
+
+/* Responsive project */
+@media (max-width: 480px) {
+  #projects h2 {
+    font-size: 1.5rem;
+  }
+
+  .project-card p {
+    font-size: 0.95rem;
+  }
+
+  .project-card img {
+    height: 150px;
+  }
+}
+
+/* contact responsive */
+@media (max-width: 440px){
+    form div input, form div textarea{
+        width: 250px;
+        padding: 8px 5px;
+    }
+}
